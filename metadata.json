@@ -1,0 +1,6 @@
+{
+  "name": "PROLINK",
+  "description": "Plataforma angolana de marketplace de serviços para pessoas singulares e empresas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
